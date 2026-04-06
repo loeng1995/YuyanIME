@@ -1,0 +1,37 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "com.yuyan.pinyin.online.release",
+  "variantName": "onlineRelease",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 2026040613,
+      "versionName": "20260406.13",
+      "outputFile": "yuyanIme_2026040613_online_release.apk"
+    }
+  ],
+  "elementType": "File",
+  "baselineProfiles": [
+    {
+      "minApi": 28,
+      "maxApi": 30,
+      "baselineProfiles": [
+        "baselineProfiles/1/yuyanIme_2026040613_online_release.dm"
+      ]
+    },
+    {
+      "minApi": 31,
+      "maxApi": 2147483647,
+      "baselineProfiles": [
+        "baselineProfiles/0/yuyanIme_2026040613_online_release.dm"
+      ]
+    }
+  ],
+  "minSdkVersionForDexing": 23
+}
