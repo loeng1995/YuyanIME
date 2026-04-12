@@ -11,9 +11,9 @@
       "type": "SINGLE",
       "filters": [],
       "attributes": [],
-      "versionCode": 2026040613,
-      "versionName": "20260406.13",
-      "outputFile": "yuyanIme_2026040613_online_release.apk"
+      "versionCode": 2026040820,
+      "versionName": "20260408.20",
+      "outputFile": "yuyanIme_2026040820_online_release.apk"
     }
   ],
   "elementType": "File",
@@ -22,14 +22,14 @@
       "minApi": 28,
       "maxApi": 30,
       "baselineProfiles": [
-        "baselineProfiles/1/yuyanIme_2026040613_online_release.dm"
+        "baselineProfiles/1/yuyanIme_2026040820_online_release.dm"
       ]
     },
     {
       "minApi": 31,
       "maxApi": 2147483647,
       "baselineProfiles": [
-        "baselineProfiles/0/yuyanIme_2026040613_online_release.dm"
+        "baselineProfiles/0/yuyanIme_2026040820_online_release.dm"
       ]
     }
   ],
